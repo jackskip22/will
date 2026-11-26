@@ -12,7 +12,7 @@ Rapier is a fast, phone-first Markdown editor for notes, diagrams, drawing and w
 - [2. Hand over an offline document](https://github.com/jackskip22/rapier-plugins/blob/main/npm/rapier-html/README.md): `npx rapier-html notes.md` writes `notes.rapier.html`, with the editor and document inside.
 - [3. Embed the editor or reader](https://github.com/jackskip22/rapier-plugins/blob/main/npm/rapier-embed/README.md): `npm install rapier-embed`. The editor's `agent: true` connects your app's own agent over WebMCP. The reader is read-only. Your app owns storage.
 - [4. Use Self-contained Markdown](https://github.com/jackskip22/rapier-plugins/blob/main/npm/rapier-markdown-kit/README.md): `npm install rapier-markdown-kit`. Keep pictures, editable drawings and layout in one `.md` file and respect [Will/1](https://github.com/jackskip22/will/blob/main/README.md) regions.
-- [5. Encode JPEG XL](https://github.com/jackskip22/rapier-jxl): `npm install rapier-jxl`. Encode anywhere JavaScript runs, with the encoder Rapier uses.
+- [5. Encode JPEG XL](https://github.com/jackskip22/rapier-jxl): `npm install jpegxl`. Encode anywhere JavaScript runs, with the encoder Rapier uses.
 - [6. Run your own door](https://github.com/jackskip22/rapier/blob/main/server/README.md): `rapier-server` serves your folder or S3-compatible bucket through MCP. Supply Node.js and Chromium. Run `rapier-server serve <folder>` with the documented browser settings.
 
 ## Reference
